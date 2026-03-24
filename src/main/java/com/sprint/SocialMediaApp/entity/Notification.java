@@ -1,6 +1,5 @@
 package com.sprint.SocialMediaApp.entity;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -18,6 +17,8 @@ public class Notification {
     private String content;
 
     private java.sql.Timestamp timestamp;
+
+    private boolean read;
 
     @ManyToOne
     @JoinColumn(name = "userID")
